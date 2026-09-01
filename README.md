@@ -2,15 +2,19 @@
 
 A Tampermonkey userscript that keeps your Brightspace (D2L) session alive by periodically pinging a lightweight API endpoint.
 
+[Install from Greasy Fork](https://greasyfork.org/en/scripts/593924-brightspace-session-keep-alive)
+
 ## Why
 
 Brightspace sessions expire after a period of inactivity, which can be annoying when you're reading course materials or working on assignments. This script sends a small request every 10 minutes to keep the session from timing out — no page refresh needed.
 
 ## Installation
 
+[![Install from Greasy Fork](https://img.shields.io/badge/Install-Greasy%20Fork-690000?logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjEwIi8+PC9zdmc+)](https://greasyfork.org/en/scripts/593924-brightspace-session-keep-alive)
+
 1. Install [Tampermonkey](https://www.tampermonkey.net/) in your browser
-2. Open the raw [`brightspace-keepalive.user.js`](brightspace-keepalive.user.js) file
-3. Tampermonkey will prompt you to install the script — click **Install**
+2. Click the badge above or go to [Greasy Fork](https://greasyfork.org/en/scripts/593924-brightspace-session-keep-alive)
+3. Click **Install this script**
 
 ## How It Works
 
