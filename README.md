@@ -6,7 +6,7 @@ A Tampermonkey userscript that keeps your Brightspace (D2L) session alive by per
 
 ## Why
 
-Brightspace sessions expire after a period of inactivity, which can be annoying when you're reading course materials or working on assignments. This script sends a small request every 10 minutes to keep the session from timing out — no page refresh needed.
+Brightspace sessions expire after a period of inactivity, which can be annoying when you're reading course materials or working on assignments. This script sends a small request every 5 minutes to keep the session from timing out — no page refresh needed.
 
 ## Installation
 
