@@ -21,6 +21,10 @@ Brightspace sessions expire after a period of inactivity, which can be annoying 
 - Every **5 minutes**, fetches `/d2l/api/versions/` (a lightweight JSON endpoint)
 - Includes session cookies to reset the server-side timeout
 
+## Note
+
+Brightspace may still show an inactivity popup reminder — that popup is driven by a **purely frontend timer** and is not tied to the actual server-side session. You can safely ignore it; the keep-alive ping prevents real session expiration regardless of whether you dismiss the popup.
+
 ## Configuration
 
 Edit the constants at the top of the script:
