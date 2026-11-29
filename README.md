@@ -16,6 +16,20 @@ Brightspace sessions expire after a period of inactivity, which can be annoying 
 2. Click the badge above or go to [Greasy Fork](https://greasyfork.org/en/scripts/593924-brightspace-session-keep-alive)
 3. Click **Install this script**
 
+## Browser Setup (Keep the Page Active)
+
+The script only runs while a Brightspace tab is **open and loaded**. Modern browsers put inactive tabs to sleep to save memory. A sleeping tab runs no scripts, so no ping is sent and the session expires. Add Brightspace to your browser's "keep active" list:
+
+- **Chrome**: Settings → **Performance** → **Memory Saver** → *Always keep these sites active* → **Add** → `brightspace.com` (or your school's domain, e.g. `yourschool.brightspace.com`)
+- **Edge**: Settings → **System and performance** → **Sleeping tabs** → *Never put these sites to sleep* → **Add** → `brightspace.com`
+- **Firefox**: open `about:config` and set `browser.tabs.unloadOnLowMemory` to `false`
+
+Also make sure that:
+
+- At least one Brightspace tab stays open. You can minimize it or switch to other tabs, but don't close it.
+- Tampermonkey is enabled for the site. On Chrome/Edge 138+, open the Tampermonkey extension details page and turn on **Allow User Scripts**, or no userscript will run.
+- Your computer doesn't go to sleep. Scripts stop while the system is asleep.
+
 ## How It Works
 
 - Every **5 minutes**, fetches `/d2l/api/versions/` (a lightweight JSON endpoint)
