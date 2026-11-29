@@ -18,10 +18,10 @@ Brightspace sessions expire after a period of inactivity, which can be annoying 
 
 ## Browser Setup (Keep the Page Active)
 
-The script only runs while a Brightspace tab is **open and loaded**. Modern browsers put inactive tabs to sleep to save memory. A sleeping tab runs no scripts, so no ping is sent and the session expires. Add Brightspace to your browser's "keep active" list:
+The script only runs while a Brightspace tab is **open and loaded**. Modern browsers put inactive tabs to sleep to save memory. A sleeping tab runs no scripts, so no ping is sent and the session expires. Turn off tab sleeping in your browser:
 
-- **Chrome**: Settings → **Performance** → **Memory Saver** → *Always keep these sites active* → **Add** → `brightspace.com` (or your school's domain, e.g. `yourschool.brightspace.com`)
-- **Edge**: Settings → **System and performance** → **Sleeping tabs** → *Never put these sites to sleep* → **Add** → `brightspace.com`
+- **Chrome**: Settings → **Performance** → **Memory** → turn **Memory Saver** off
+- **Edge**: Settings → **System and performance** → **Performance** → **Memory** → turn **Automatically put tabs to sleep** off
 - **Firefox**: open `about:config` and set `browser.tabs.unloadOnLowMemory` to `false`
 
 Also make sure that:
